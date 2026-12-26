@@ -1,0 +1,97 @@
+{
+  "count": 6,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 101,
+      "name": "sw-core-01",
+      "status": {
+        "value": "active",
+        "label": "Active"
+      },
+      "primary_ip4": {
+        "id": 201,
+        "address": "10.20.1.10/24"
+      },
+      "site": {
+        "name": "lab-a"
+      }
+    },
+    {
+      "id": 102,
+      "name": "fw-edge-01",
+      "status": {
+        "value": "active",
+        "label": "Active"
+      },
+      "primary_ip4": {
+        "id": 202,
+        "address": "10.20.1.11/24"
+      },
+      "site": {
+        "name": "lab-a"
+      }
+    },
+    {
+      "id": 103,
+      "name": "srv-app-01",
+      "status": {
+        "value": "active",
+        "label": "Active"
+      },
+      "primary_ip4": {
+        "id": 203,
+        "address": "10.20.1.20/24"
+      },
+      "site": {
+        "name": "lab-a"
+      }
+    },
+    {
+      "id": 104,
+      "name": "srv-db-01",
+      "status": {
+        "value": "active",
+        "label": "Active"
+      },
+      "primary_ip4": {
+        "id": 204,
+        "address": "10.20.1.30/24"
+      },
+      "site": {
+        "name": "lab-a"
+      }
+    },
+    {
+      "id": 105,
+      "name": "srv-web-02",
+      "status": {
+        "value": "planned",
+        "label": "Planned"
+      },
+      "primary_ip4": {
+        "id": 205,
+        "address": "10.20.1.40/24"
+      },
+      "site": {
+        "name": "lab-a"
+      }
+    },
+    {
+      "id": 106,
+      "name": "sw-access-04",
+      "status": {
+        "value": "active",
+        "label": "Active"
+      },
+      "primary_ip4": {
+        "id": 206,
+        "address": "10.20.1.50/24"
+      },
+      "site": {
+        "name": "lab-a"
+      }
+    }
+  ]
+}
