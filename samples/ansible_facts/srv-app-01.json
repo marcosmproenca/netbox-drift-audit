@@ -1,0 +1,16 @@
+{
+  "ansible_facts": {
+    "ansible_hostname": "srv-app-01",
+    "ansible_fqdn": "srv-app-01.lab.internal",
+    "ansible_default_ipv4": {
+      "address": "10.20.1.20",
+      "interface": "eth0",
+      "netmask": "255.255.255.0"
+    },
+    "ansible_all_ipv4_addresses": [
+      "10.20.1.20"
+    ],
+    "ansible_distribution": "Ubuntu",
+    "ansible_distribution_version": "24.04"
+  }
+}
