@@ -1,0 +1,7 @@
+name,ip,status
+sw-core-01,10.20.1.10,active
+fw-edge-01,10.20.1.11/24,active
+srv-app-01,10.20.1.20,active
+srv-db-01,10.20.1.35,active
+srv-web-02,10.20.1.40,active
+srv-cache-01,10.20.1.60,active
